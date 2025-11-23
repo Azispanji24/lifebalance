@@ -60,7 +60,7 @@ export default function Journal() {
       setAiResponse(res.data.aiResponse);
     } catch (err) {
       console.error("AI Error:", err);
-      setAiResponse("Maaf, analisis AI tidak tersedia saat ini.");
+      setAiResponse("Maaf, Analisis AI tidak tersedia saat ini.");
     }
   };
 
